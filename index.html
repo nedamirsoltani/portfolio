@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neda Mirsoltani - Dental Hygiene Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c6e9b;
+            --secondary: #4a9cc9;
+            --accent: #f8b133;
+            --light: #f0f7fc;
+            --dark: #1a3c5a;
+            --text: #333;
+            --white: #ffffff;
+            --teal: #3ab4a6;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.8) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.6) 0%, transparent 20%),
+                linear-gradient(135deg, rgba(240, 247, 252, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%);
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 20 C60 15, 70 25, 65 35 C70 45, 60 55, 50 50 C40 55, 30 45, 35 35 C30 25, 40 15, 50 20 Z' fill='none' stroke='%234a9cc9' stroke-width='0.5' opacity='0.1'/%3E%3C/svg%3E"),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 L35 15 L45 15 L37 22 L40 32 L30 26 L20 32 L23 22 L15 15 L25 15 Z' fill='none' stroke='%23f8b133' stroke-width='0.3' opacity='0.1'/%3E%3C/svg%3E");
+            background-size: 150px, 100px;
+            z-index: -1;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--teal));
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(255,255,255,0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255,255,255,0.1) 0%, transparent 50%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            padding: 1rem 1.5rem;
+            position: relative;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links li::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--accent);
+            transition: all 0.3s;
+            transform: translateX(-50%);
+        }
+        
+        .nav-links li:hover::after {
+            width: 80%;
+        }
+        
+        section {
+            padding: 4rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--teal));
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+        
+        .card {
+            background-color: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.4s, box-shadow 0.4s;
+            border-top: 4px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--teal));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.12);
+        }
+        
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .intro-content {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+        
+        .profile-container {
+            flex: 0 0 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--secondary), var(--teal));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+            border: 5px solid white;
+            overflow: hidden;
+        }
+        
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .profile-info {
+            background: linear-gradient(135deg, #f8fafc, #ffffff);
+            border-radius: 12px;
+            padding: 1.5rem;
+            width: 100%;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--accent);
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .info-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--teal));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-right: 1rem;
+            font-size: 0.9rem;
+        }
+        
+        .info-text {
+            flex: 1;
+        }
+        
+        .info-label {
+            font-size: 0.8rem;
+            color: var(--primary);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .info-value {
+            font-weight: 500;
+            color: var(--dark);
+        }
+        
+        .intro-text {
+            flex: 1;
+        }
+        
+        .sop-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .sop-card {
+            border-left: 4px solid var(--primary);
+        }
+        
+        .sop-card h3 {
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .sop-card h3 i {
+            color: var(--teal);
+        }
+        
+        .sop-section {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+        
+        .sop-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .evidence-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .evidence-item {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            transition: all 0.4s;
+            background: linear-gradient(135deg, #f8fafc, #ffffff);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .evidence-item:hover {
+            background: linear-gradient(135deg, #ffffff, #f0f7fc);
+            transform: translateY(-5px);
+        }
+        
+        .evidence-icon {
+            font-size: 3.5rem;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .reflection-content {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            position: relative;
+        }
+        
+        .reflection-content::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 6px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary), var(--teal));
+            border-radius: 3px 0 0 3px;
+        }
+        
+        .reflection-point {
+            margin-bottom: 2rem;
+            padding-left: 1.5rem;
+            border-left: 3px solid var(--accent);
+        }
+        
+        .reflection-point h3, .reflection-point h4 {
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .reflection-point h3 i, .reflection-point h4 i {
+            color: var(--teal);
+        }
+        
+        .artifact-section {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--primary);
+        }
+        
+        .photo-placeholder {
+            background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            margin: 1.5rem 0;
+            border: 2px dashed var(--secondary);
+        }
+        
+        .photo-placeholder i {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, var(--dark), var(--primary));
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+            margin-top: 2rem;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            transition: transform 0.3s, color 0.3s;
+        }
+        
+        .social-links a:hover {
+            transform: translateY(-5px);
+            color: var(--accent);
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--teal));
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            background: linear-gradient(135deg, var(--teal), var(--primary));
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .floating-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .shape {
+            position: absolute;
+            opacity: 0.1;
+        }
+        
+        .shape-1 {
+            top: 10%;
+            left: 5%;
+            width: 100px;
+            height: 100px;
+            background: var(--primary);
+            border-radius: 50%;
+            animation: float 15s infinite ease-in-out;
+        }
+        
+        .shape-2 {
+            top: 70%;
+            right: 10%;
+            width: 150px;
+            height: 150px;
+            background: var(--teal);
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: float 18s infinite ease-in-out reverse;
+        }
+        
+        .shape-3 {
+            bottom: 20%;
+            left: 15%;
+            width: 80px;
+            height: 80px;
+            background: var(--accent);
+            border-radius: 50%;
+            animation: float 12s infinite ease-in-out;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+            }
+        }
+        
+        /* CV Styles */
+        .cv-section {
+            margin-bottom: 2.5rem;
+        }
+        
+        .cv-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+        
+        .cv-item:last-child {
+            border-bottom: none;
+        }
+        
+        .cv-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+        
+        .cv-date {
+            color: var(--primary);
+            font-weight: 500;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .skill-category {
+            margin-bottom: 1.5rem;
+        }
+        
+        .skill-item {
+            margin-bottom: 0.8rem;
+        }
+        
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.3rem;
+        }
+        
+        .skill-bar {
+            height: 8px;
+            background-color: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .skill-level {
+            height: 100%;
+            background: linear-gradient(to right, var(--primary), var(--teal));
+            border-radius: 4px;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--teal));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .intro-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .profile-container {
+                flex: 0 0 auto;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .nav-links li {
+                padding: 0.8rem 1rem;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .cv-header {
+                flex-direction: column;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <header>
+        <div class="container">
+            <h1>Neda Mirsoltani</h1>
+            <p>Georgian College </p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-links">
+                <li><a href="#introduction"><i class="fas fa-user"></i> Introduction</a></li>
+                <li><a href="#semester1-reflection"><i class="fas fa-book-open"></i> Semester 1</a></li>
+                <li><a href="#cv"><i class="fas fa-file-alt"></i> CV</a></li>
+                <li><a href="#sop-assessment"><i class="fas fa-clipboard-check"></i> SOP Assessment</a></li>
+                <li><a href="#final-reflection"><i class="fas fa-star"></i> Final Reflection</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section id="introduction">
+            <h2 class="section-title">Introduction</h2>
+            <div class="card">
+                <div class="intro-content">
+                    <div class="profile-container">
+                                                                                   <div class="profile-img">
+                          
+<img src="neda.jpg" width="300" height="290" alt="Neda Mirsoltani" title="Neda Mirsoltani" />
+                        </div>
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="info-text">
+                                    <div class="info-label">Name</div>
+                                    <div class="info-value">Neda Mirsoltani</div>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="info-text">
+                                    <div class="info-label">Program</div>
+                                    <div class="info-value">Dental Hygiene, Georgian College</div>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="info-text">
+                                    <div class="info-label">Graduation</div>
+                                    <div class="info-value">December 2025</div>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <div class="info-label">Email</div>
+                                    <div class="info-value"> Masoumeh.Mirsoltani@MyGeorgian.ca</div>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-text">
+                                    <div class="info-label">Location</div>
+                                    <div class="info-value">Barrie, Ontario, Canada</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="#cv" class="btn"><i class="fas fa-arrow-down"></i> View CV</a>
+                        </div>
+                    </div>
+                    <div class="intro-text">
+                        <h3>About Me</h3>
+                        <p>
+                        <p>I am a Dental Hygiene student at Georgian College, I never imagined that I would become a dental hygienist one day. When I decided to step into this path, I have been working hard from the first day of the program, with now just two months remaining until graduation. I enjoyed my journey. I enjoy becoming a dental hygienist step by step. I realized how rewarding it is to promote oral health and help people smile and laugh with confidence. During this journey, I have developed skills in patient care, communication and professionalism. My ultimate goal is to provide client care to improve both oral health and overall well-being. 
+</p>
+                        
+                        <h4 style="margin-top: 1.5rem;">Why I Chose Dental Hygiene?</h4>
+                        <p>I chose dental hygiene because I believe oral health is an important part of overall health and well-being. I like helping people to smile and laugh with confidence. I like educating them to improve or maintain their oral health. Dental hygiene gives me magic power to have a positive influence on people's lives by preventing oral health problems and promoting wellness.</p>
+                        
+                        <div style="margin-top: 1.5rem;">
+                            <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="semester1-reflection">
+            <h2 class="section-title">Reflection on Semester 1</h2>
+            <div class="card">
+                <div class="reflection-content">
+                    <p>During my first semester, it was like entering to the new and exciting world, the world of dental hygiene. I learned about oral health care and client centered practice as well as infection control, dental anatomy, dental charting. At the beginning of semester it was overwhelming, but with time I became more confident in my knowledge and skill.</p>
+                    <p>I also learned about the importance of teamwork and time management in clinic. Working with my peers, taught me to be organized and detail oriented. semester 1 helped me to build a strong foundation for my dental hygiene journey and motivated me to improving my clinical and interpersonal skills.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="cv">
+            <h2 class="section-title">Curriculum Vitae</h2>
+            <div class="card">
+                <div class="cv-section">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Diploma in Dental Hygiene</h4>
+                            <span class="cv-date">2023 - 2025 (Expected)</span>
+                        </div>
+                        <p><strong>Georgian College, Barrie, Ontario</strong></p>
+                        <p>Comprehensive training in dental hygiene theory and practice, including patient assessment, treatment planning, preventive care, and community health promotion.</p>
+                    </div>
+                    
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Pre-Health Sciences Certificate</h4>
+                            <span class="cv-date">2022 - 2023</span>
+                        </div>
+                        <p><strong>Georgian College, Barrie, Ontario</strong></p>
+                        <p>Foundation studies in health sciences, biology, chemistry, and communication skills essential for healthcare professions.</p>
+                    </div>
+                </div>
+                
+                <div class="cv-section">
+                    <h3><i class="fas fa-briefcase"></i> Clinical Experience</h3>
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Student Dental Hygienist - Clinical Practicum</h4>
+                            <span class="cv-date">2023 - Present</span>
+                        </div>
+                        <p><strong>Georgian College Dental Clinic</strong></p>
+                        <ul>
+                            <li>Performed comprehensive oral health assessments for diverse patient populations</li>
+                            <li>Developed and implemented individualized treatment plans</li>
+                            <li>Provided preventive services including scaling, root planing, and fluoride applications</li>
+                            <li>Educated patients on oral hygiene techniques and nutritional counseling</li>
+                            <li>Maintained accurate patient records in compliance with CDHO standards</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="cv-section">
+                    <h3><i class="fas fa-tools"></i> Skills & Competencies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4>Clinical Skills</h4>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Oral Health Assessment</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Scaling & Root Planing</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Radiography</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Local Anesthesia</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h4>Professional Skills</h4>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Patient Education</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Treatment Planning</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Infection Control</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>Interprofessional Collaboration</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cv-section">
+                    <h3><i class="fas fa-award"></i> Certifications</h3>
+                    <div class="cv-item">
+                        <ul>
+                            <li>CPR & First Aid Certification (Current)</li>
+                            <li>Infection Prevention and Control Certificate</li>
+                            <li>WHMIS Certification</li>
+                            <li>CDHO Student Registration</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="cv-section">
+                    <h3><i class="fas fa-users"></i> Professional Affiliations</h3>
+                    <div class="cv-item">
+                        <ul>
+                            <li>Student Member - Canadian Dental Hygienists Association</li>
+                            <li>Student Member - College of Dental Hygienists of Ontario</li>
+                            <li>Member - Ontario Dental Hygienists' Association</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="sop-assessment">
+            <h2 class="section-title">CDHO Standards of Practice Self-Assessment</h2>
+            <div class="card">
+                <div class="sop-section">
+                    <h3><i class="fas fa-teeth"></i> Section 1: Dental Hygiene Services and Programs</h3>
+                    <p>Dental hygiene services include all interventions in dental hygiene scope of practice. They are created to improve and maintain optimal oral health for individuals and communities. During my clinical experience, I applied the Dental hygiene process of care composed of assessments, diagnosis, planning, implementation and finally Evaluation to provide safe, effective and individualized care.</p>
+                </div>
+                
+                <div class="sop-section">
+                    <h4>Assessment</h4>
+                    <p>The first step of care, Assessment includes collecting, recording, documenting and analyzing data obtained from the client to identify oral health risks and client needs. I collected data from the client through medical and dental history, extraoral and intraoral examinations, dental charting, radiographs and periodontal assessments.</p>
+                    <p>I applied professional judgement and my knowledge to perform assessments.</p>
+                    <p>I collected information about my client oral health knowledge, beliefs in oral health and daily oral self care methods.</p>
+                    <p>These assessments helped me to identify risks, the client's need and eventually to provide client centered care, demonstrating SOP 8.1 – Assessment.</p>
+                </div>
+                
+                <div class="sop-section">
+                    <h4>Diagnosis</h4>
+                    <p>During the diagnosis phase, I analyzed all the information obtained from the assessment based on the client's needs.</p>
+                    <p>I used assessment findings to identify dental hygiene considerations and finally use them in care plan as an intervention.</p>
+                    <p>I explained all my findings to the client using simple language and visuals to ensure they understood.</p>
+                    <p>I had help and support from my instructors during the entire care process.</p>
+                    <p>This step helped me to provide interventions that are evidence based, appropriate and based on client's needs, demonstrating with SOP 8.2 – Diagnosis.</p>
+                </div>
+                
+                <div class="sop-section">
+                    <h4>Planning</h4>
+                    <p>In the planning phase, I developed individualized measurable goals, and interventions to improve oral health.</p>
+                    <p>I identified the Client's needs and set goals based on client's needs.</p>
+                    <p>Then I prepared a care plan based on assessment data.</p>
+                    <p>Then I presented the care plan to the client and explained all risk and benefits, as well as alternative options.</p>
+                    <p>I included evaluations in my care plan to evaluate the effectiveness of interventions and determine if the goals were achieved, demonstrating with SOP 8.4 – Planning.</p>
+                </div>
+                
+                <div class="sop-section">
+                    <h4>Implementation</h4>
+                    <p>During the implementation phase, I performed care plan effectively while considering safety and comfort of client.</p>
+                    <p>I practiced infection prevention and control and maintained CPR certification.</p>
+                    <p>I obtained informed consent from the client before all interventions.</p>
+                    <p>I delivered evidence-based intervention to the client, such as scaling, oral health education and oral self care instructions and Fluoride Varnish.</p>
+                    <p>I managed client pain and anxiety by Local or topical anesthetic and provided pre and post care instructions.</p>
+                    <p>I delivered Oral self care instruction to encourage the client to maintain proper routine oral hygiene, demonstrating with SOP 8.5 – Implementation.</p>
+                </div>
+                
+                <div class="sop-section">
+                    <h4>Evaluation</h4>
+                    <p>Evaluations are used to measure the outcomes of delivered interventions for the client.</p>
+                    <p>I collected post operative data after interventions and compared it with assessments.</p>
+                    <p>I explained the outcomes to the client</p>
+                    <p>I used assessments and feedback to revise, continue or even terminate interventions as needed.</p>
+                    <p>I determined the appropriate intervals based on Client diagnosis, to do continuing care or re-care</p>
+                    <p>During this process, I empower my skills such as critical thinking, problem solving, time management and clinical decision making. I was able to deliver effective, individualized, client centered dental hygiene care to clients that was aligned with CDHO standards of practice, demonstrating with SOP 8.6 – Evaluation.</p>
+                </div>
+                
+                <div class="artifact-section">
+                    <h3><i class="fas fa-file-medical"></i> Evidence / Artifact 1 – Implant Assessment</h3>
+                    <p><strong>Description:</strong></p>
+                    <p>We had a dental implant lecture in my Periodontics course in Semester 5. Our professor taught us about about the examination of peri-implant tissues, pocket depths, gingival health. We compared it to natural teeth, and bone levels around implants. Before this lesson, I did not realized that bone loss could affect an implant or that an implant could become unhealthy.</p> <br>
+                    
+                    <p><strong>Evidence Included:</strong></p>
+                    <ul>
+                        <li>Periodontal exam of the implant tooth (chart and measurements)</li>
+                        <li>Dental chart documenting the implant site and surrounding tissues</li>
+                    </ul>
+                    
+                   
+<div style="text-align:center">                             <img src="Screenshot 2025-10-25 220009.png" width="200" height="315" alt="Dental Chart of Implant" title="Dental Chart of Implant" /></div> 
+<div style="text-align:center"><img src="Screenshot 2025-10-25 215946.png" width="277" height="563" alt="Perio Exam of Implant Tooth #12" title="Perio Exam of Implant Tooth #12" /><div style="text-align:center"></div></div> <br>
+                          
+                   
+                    
+                    <p><strong>Reflection and Connection to EOP:</strong></p>
+                    <p>Luckily, I had a client with a dental implant that I could apply my knowledge to him. I observed bone loss on the radiograph as well as bleeding around the implant during performing periodontal exam. As I learned, bleeding in implant tooth is indicator of peri-implantitis. There were gaps in the radiographs between the abutment and crown, and the probing depths were increased due to bone loss. I performed gentle debridement on the implant for the first time with guide and support from my instructor. I used the common technique that I used to debride, for debriding implant tooth. I just debrided implant tooth with extra caution. This experience allowed me to connect theory to clinical practice and strengthen my critical thinking. I understood the importance of using evidence-based knowledge to assess and manage implant health. It demonstrates my improvement in Knowledge Application (SOP 8.6) and Assessment (SOP 8.1) by applying learned concepts to real client care safely and effectively.</p> <br>
+                    
+                    <p><strong>Explain the Evidence</strong></p>
+                    <p>I added the periodontal exam and the dental chart of the implant tooth as evidences for this artifact.</p>
+                    <p>Periodontal exam: It shows the measurements, such as probing depth, bleeding on probing. It shows that I applied the lecture knowledge- my learning- to a real clinical situation, I observed indicators of peri-implantitis such as bleeding and increased probing depths. This connects to SOP 8.1 Assessment and SOP 8.6 Knowledge Application because I used evidence-based knowledge to evaluate implant health accurately.</p>
+                    <p>Dental chart: The chart documents the implant site. It shows how I carefully recorded my findings and compared them to normal peri-implant and natural tooth anatomy.</p>
+                    <p>So these pieces of evidence show my ability to assess implant health, recognize clinical signs of peri-implant disease like peri-implantitis, and document findings accurately, which is an important part of dental hygiene practice.</p>  <br>
+                    
+                    <div class="sop-section">
+                        <h4>Artifact 1 – Implant Assessment: Reflection</h4>
+                        <p>This artifact shows my skill to assess the health of an implant and to apply the knowledge that I learned in clinical practice. It aligns with the PLOs for assessment – SOP 8.1 – and evidence-based care – SOP 8.6. Completing the implant exam and recording measurements, such as probing depth and bleeding, allowed me to apply lecture knowledge in a real and practical clinical setting. 
+</p>
+                      <p>I understood that small changes in tissues around the implant, that are observable clinically and in radiographs, can be a sign of peri-implantitis. I realized that debridement is very beneficial for the client’s oral health. I am most proud of performing the debridement carefully and documenting findings accurately. I also realized how my debriding skill improved step by step through practice. 
+</p>
+                      <p>I felt challenged and scared at first because I didnt want to touch an implant to prevent from any damage to implant, as I know it is very expensive to have implant. My fear and hesitation made the first attempt more stressful and challenging, which could have affected my performance if not guided by my instructor. Maybe that's why the care is more delicate than natural teeth. But I also felt proud and much more relieved when I could perform the procedure safely and accurately. What went well was my accurate documentation and application of evidence-based techniques, while the difficulty was ensuring gentle and precise debridement around the implant. I learned that attention to details can prevent from more complications and problems. 
+</p>
+                       <p>To improve in the future, I plan to continue practicing implant assessments and debridement techniques. I want to deepen my understanding of managing peri-implant diseases. I wonder how using new instruments or techniques could further improve patient outcomes and safety. 
+</p>
+                       <p></p>
+                      
+                      <p>&nbsp;</p>
+                    <h3><i class="fas fa-teeth"></i> Section 2: Knowledge Application</h3>  
+By applying knowledge in practice, I improved my critical thinking, clinical judgment and professional decision-making skills that helped me to deliver high quality, evidence based and client centered dental hygiene care and in line with CDHO standards of practice. 
+Knowledge application means using up-to-date, reliable and accurate information to make the best decision for client care. I reviewed new knowledge, combined and assessed them carefully before applying it to practice. This helped me provide care that was safe, effective, and personalized to their needs. 
+Consulting Credible Resources (SOP 8.6 a) 
+I used reliable sourThis artifact shows my ability to critique my own performance, apply learning, and commit to improvement, showing growth toward the PLOs.ces, such as my course materials and clinical guidelines, to plan interventions for my clients care plan. This gave me confidence that the care I provided—such as scaling, teaching oral health habits, and giving self-care instructions—was supported and approved by research and based on ethical standards. 
+
+                </div>
+                
+                <div class="sop-section">
+                    <h4>Evidence-Based Decision-Making (SOP 8.6 c)</h4>
+                    <p>I reviewed my client’s assessment results very carefully, considered every detail and used critical thinking to make informed decision about the best interventions. I used different information sources and applied what made the most sense for my client in a safe and practical way. 
+Integration and Optimal Outcomes (SOP 8.6 d–e) 
+I only used new techniques after making sure they were safe and appropriate for my client. This approach helped me provide care that focused on their needs and supported better oral health outcomes. </p>
+                </div>
+                                 
+                              
+                <div class="artifact-section">
+                    <h3><i class="fas fa-file-medical"></i> Evidence / Artifact 2 – Radiograph Interpretation</h3>
+                    <p><strong>Description:</strong></p>
+                    <p>I have been practicing dental radiograph interpretation in my dental hygiene courses since Semester 3. I applied these skills in the clinic. I was interpreting radiographs to identify fillings, bone levels, and other dental conditions like furcation. I learned that Interpreting radiographs accurately is essential for diagnosis, safe and effective client care.  <br>
+Evidence Included: 
+  
+
+My dental chart documenting findings 
+
+Radiograph interpretation notes 
+ 
+
+Instructor feedback on my dental assessment  <br>
+                    <p><strong>Evidence Included:</strong></p>
+                    <ul>
+                        <li>Periodontal exam of the implant tooth (chart and measurements)</li>
+                        <li>Dental chart documenting the implant site and surrounding tissues</li>
+                    </ul>
+                    
+                    <img src="Screenshot 2025-10-26 140513.png" width="257" height="294" alt="Dental Chart" title="Dental Chart" /> 
+                      <img src="Screenshot 2025-10-26 140519.png" width="142" height="186" alt="DEntal Chart" title="DEntal Chart" />
+                         <img src="Screenshot 2025-10-26 140420.png" width="780" height="357" alt="Radiograph Interpretation" title="Radiograph Interpretation" />  
+                         <img src="Screenshot 2025-10-25 235722.png" width="1326" height="756" alt="Dental Hard Tissue Assessment" title="Dental Hard Tissue Assessment" />
+                    
+                    <p><strong>Reflection and Connection to EOP:</strong></p>
+                    <p></p>
+                    
+                    <p><strong>Explain the Evidence</strong></p>
+                    <p>I added the periodontal exam and the dental chart of the implant tooth as evidences for this artifact.</p>
+                    <p>Periodontal exam: It shows the measurements, such as probing depth, bleeding on probing. It shows that I applied the lecture knowledge- my learning- to a real clinical situation, I observed indicators of peri-implantitis such as bleeding and increased probing depths. This connects to SOP 8.1 Assessment and SOP 8.6 Knowledge Application because I used evidence-based knowledge to evaluate implant health accurately.</p>
+                    <p>Dental chart: The chart documents the implant site. It shows how I carefully recorded my findings and compared them to normal peri-implant and natural tooth anatomy.</p>
+                    <p>So these pieces of evidence show my ability to assess implant health, recognize clinical signs of peri-implant disease like peri-implantitis, and document findings accurately, which is an important part of dental hygiene practice.</p>  <br>
+                    
+                    <div class="sop-section">
+                        <h4>Artifact 2 – Radiograph Interpretation: Reflection       </h4> 
+                        
+                        <p>This artifact shows my improvement in radiograph interpretation. It is composed of identifying dental conditions, interpreting bone levels, and documenting clinical findings accurately. It supports the PLOs for assessment - SOP 8.1 and knowledge application, SOP 8.6. By interpreting radiographic findings and comparing them to client reports, I learned to trust my findings based on my observation. The next step is to confirm information with my client to improve clinical judgment.</p> 
+                         <p>I am proud of how I improved my attention to detail and accuracy in radiograph interpretation after missing some restorations previously. I was feeling nervous and unsure during clinical assessments. I didn’t want to make mistakes that led to wrong client care. The most difficult part was learning to be confident in interpreting radiograph findings and combining my findings with client reports. What went well was my progress to correctly identify restorations, bone levels, and other dental conditions. What was easy for me was recording the findings when I was confident in my observations.</p>
+                          <p>I know that I have to put more time into reviewing all radiographs carefully and verifying those findings with client reports. To improve in the future, I plan to continue practicing radiograph interpretation regularly and seek feedback from instructors on challenging cases. I wonder how using new radiographic technologies or software could further enhance my accuracy and efficiency. This artifact shows my skill to critically evaluate my performance in radiograph interpretation, adjust my actions, and apply evidence-based knowledge, highlighting my development toward meeting the PLOs.</p>  
+                      <p>&nbsp;</p>
+                    </div>
+               
+        </section>
+                   
+        <section id="final-reflection">
+            <h2 class="section-title">Final Reflection: Making Unexpected Connections</h2>
+            <div class="card">
+                                                      <p>Reflecting on my journey in the Dental Hygiene program, I can see my improvement in skills. I can see that I have grown personally and professionally. Each semester was like new challenges and learning opportunities for me. It helped me to be more confident in critical thinking, and clinical judgment. I have three experiences that helped me to understand dental hygiene profession better. First applying my knowledge during an implant assessment. Second, improving my radiograph interpretation skills, and third, learning to stay calm, focused and professional when facing challenges in clinic.</p>
+
+                <div class="reflection-point">
+                </div>
+                
+                <div class="reflection-point">
+<div style="text-align:left">                   <p>The implant assessment was one of those interesting experiences for me. Before that experience, I did not fully understand implant care could be complex. When I assessed my client’s implant, I observed bone loss and bleeding. I realized the relation between theory and practice in real clinical care. Performing debridement with guidance from my instructor helped me gain confidence in using evidence-based techniques. It showed me the importance of accuracy, gentle debridement technique, and critical thinking in providing professional care to my client.</p></div>
+                </div>
+                
+                <div class="reflection-point">
+                    <p>The next important experience was improving my skill in radiograph interpretation. Early in dental hygiene program, I had problems identifying and recognizing fillings and other details in radiographs and I was not confident in my findings. 
+I even failed one assessment because I trusted the client’s word instead of my own observations. That experience taught a valuable lesson to me. I learned to trust my professional judgment and the evidence that I observed. I worked hard to improve my observation and documentation skills. And now I feel more confident in interpreting radiographs. 
+</p>
+                </div>
+                
+                <p>The third clinical experience taught me to stay calm and professional at all times in clinic, even in situations that don’t go as planned. I had many clients that were anxious and uncooperative. Some were not sure about the treatment. These situations helped me learn patience, empathy, and communication—skills that are essential for building trust and providing client-centered care. 
+</p>
+                
+                           <p>All these experiences helped me to increase my skills in assessment, communication, and problem-solving. These are essential for a professional Dental hygienist. They also reinforced my professional values—providing safe, ethical, and evidence-based care. My ultimate goal is to continue growing as a dental hygienist. I want to continue my learning from each experience, and I want to open my own clinic one day in the near future where I can deliver high-quality care to the community. </p>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <h3>Neda Mirsoltani - Dental Hygiene Portfolio</h3>
+                <p>Gerogian College Dental Hygiene Program&nbsp;&nbsp;</p>
+                <p>This portfolio demonstrates my competencies aligned with CDHO Standards of Practice</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>&nbsp;</h4>
+                            <p>Masoumeh.Mirsoltani@MyGeorgian.ca&nbsp;</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>&nbsp;</h4>
+                            <p>Barrie, Ontario, Canada</p>
+                      </div>
+                    </div>
+                </div>
+              <div class="social-links">
+                    <a href="mailto:nedamirsoltani83@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <p>&copy; 2025 Neda Mirsoltani. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
